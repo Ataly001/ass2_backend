@@ -1,0 +1,47 @@
+[
+  {
+    "id": "22222222-2222-4222-8222-222222222201",
+    "description": "Camry",
+    "amount": 350,
+    "category": "transport",
+    "date": "2026-12-12",
+    "createdAt": "2026-12-10T08:30:00.000Z",
+    "updatedAt": "2026-12-25T07:57:16.786Z"
+  },
+  {
+    "id": "22222222-2222-4222-8222-222222222202",
+    "description": "Ataly",
+    "amount": 3000,
+    "category": "transport",
+    "date": "2026-12-11",
+    "createdAt": "2026-12-11T11:15:00.000Z",
+    "updatedAt": "2026-12-25T08:03:22.885Z"
+  },
+  {
+    "id": "22222222-2222-4222-8222-222222222203",
+    "description": "Laptop charger",
+    "amount": 1200,
+    "category": "study",
+    "date": "2026-12-12",
+    "createdAt": "2026-12-12T15:00:00.000Z",
+    "updatedAt": "2026-12-12T15:00:00.000Z"
+  },
+  {
+    "id": "22222222-2222-4222-8222-222222222204",
+    "description": "Beshbarmak",
+    "amount": 2400,
+    "category": "food",
+    "date": "2026-12-14",
+    "createdAt": "2026-12-14T13:20:00.000Z",
+    "updatedAt": "2026-12-14T13:20:00.000Z"
+  },
+  {
+    "id": "bb0ac409-eb72-46c8-a20a-0372d2535d9b",
+    "description": "lol",
+    "amount": 100,
+    "category": "transport",
+    "date": "2026-12-05",
+    "createdAt": "2026-12-25T07:56:06.215Z",
+    "updatedAt": "2026-12-25T07:56:06.215Z"
+  }
+]
